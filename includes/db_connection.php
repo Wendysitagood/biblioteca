@@ -1,7 +1,7 @@
 <?php
 // Configuración de la base de datos
 $servername = "localhost"; // Generalmente 'localhost'
-$username = "root";       // Tu nombre de usuario de la base de datos
+$username = "root";       // nombre de usuario de la base de datos
 $password = "";           // Tu contraseña de la base de datos (vacía por defecto en XAMPP)
 $dbname = "biblioteca_colegio"; // El nombre de la base de datos que creamos
 
